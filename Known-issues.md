@@ -1,6 +1,21 @@
+## Editing the user configuration does not change anything
+
+On snap, the user configuration is located in `/home/<user>/snap/vpv/current/.vpvrc`.
+
+Because of this, the following commands will have very different behaviors:
+```
+$ vpv ~/Pictures    # ~ expanded by the shell which is not run in snap confinement (-> /home/user/Pictures)
+$ vpv '~/Pictures'  # ~ expanded by vpv, run in snap confinement (-> /home/user/snap/vpv/current/Pictures)
+```
+
+
 ## cannot open path of the current working directory: permission denied
 
 This issue happens when opening `vpv` from a shell inside a `fuse` directory (e.g. using `sshfs`).
 
 To fix it, edit `/etc/fuse.conf` as root and uncomment the line `user_allow_other`.
 When mount a remote folder using `sshfs`, add the option `-o allow_other`.
+
+## My image X does not load.
+
+Please open an issue and send me an email.
