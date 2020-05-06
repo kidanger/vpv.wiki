@@ -3,9 +3,11 @@
 On snap, the user configuration is located in `/home/<user>/snap/vpv/current/.vpvrc`.
 
 Because of this, the following commands will have very different behaviors:
-```
-$ vpv ~/Pictures    # ~ expanded by the shell which is not run in snap confinement (-> /home/user/Pictures)
-$ vpv '~/Pictures'  # ~ expanded by vpv, run in snap confinement (-> /home/user/snap/vpv/current/Pictures)
+```bash
+# ~ expanded by the shell which is not run in snap confinement (-> /home/user/Pictures)
+$ vpv ~/Pictures
+# ~ expanded by vpv, run in snap confinement (-> /home/user/snap/vpv/current/Pictures)
+$ vpv '~/Pictures'
 ```
 
 
