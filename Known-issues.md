@@ -20,4 +20,4 @@ When mount a remote folder using `sshfs`, add the option `-o allow_other`.
 
 ## My image X does not load.
 
-Please open an issue and send me an email.
+Please open an issue or send me an email.
