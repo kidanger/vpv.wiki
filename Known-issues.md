@@ -18,6 +18,8 @@ This issue happens with snap when opening `vpv` from a shell inside a `fuse` dir
 To fix it, edit `/etc/fuse.conf` as root and uncomment the line `user_allow_other`.
 When mounting a remote folder using `sshfs`, add the option `-o allow_other`.
 
+If `vpv` indicates that it cannot load remote images due to permission issues, add the options `-o uid=$(id -u) -o gid=$(id -g)`.
+
 ## My image X does not load.
 
 Please open an issue or send me an email.
