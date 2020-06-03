@@ -35,7 +35,7 @@ display='absolute' (vpv-specific)
 
 # terminal
 
-    vpv noisy denoised t:'imgerr PSNR #1 #2'
+    vpv groundtruth denoised t:'imgerr PSNR #1 #2'
 
 # numpy arrays
 
