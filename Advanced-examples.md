@@ -23,6 +23,11 @@ plambda and octave integration
 
     vpv noisy denoised o:'1,2 @(x,y) cat(2, x(:,1:round($1)), y(:,round($1)+1:end))' l:fullscreen
 
+    vpv sar-image.tif e:'1 x[0] x[1] hypot'
+    vpv sar-image.tif e:'1 x[0] x[1] atan2'
+    vpv sar-image.tif o:'1 @(x)hypot(x(:,:,1),x(:,:,2))'
+    vpv sar-image.tif o:'1 @(x)atan2(x(:,:,1),x(:,:,2))'
+
 # SVG
 
 livereload
